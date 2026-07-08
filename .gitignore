@@ -1,0 +1,11 @@
+node_modules/
+
+data/*.txt
+reports/*.txt
+logs/*.log
+backups/*.txt
+
+.env
+
+.DS_Store
+Thumbs.db
